@@ -1,0 +1,33 @@
+.cv-container {
+    display: flex; 
+    justify-content: space-between;
+}
+
+.sidebar {
+    padding-right: 10px;
+    background-color: darkslategray;
+    padding-left: 100px;
+}
+
+.profile-img-container {
+    padding-top: 100px; 
+    padding-left: 60px;
+    padding-right: 150px;
+}
+
+.name-container {
+    padding-top: 50px; 
+    font-size: xx-large;
+}
+
+.text-white {
+    color: white;
+}
+
+.main-content {
+    background-color: rgb(241, 233, 233);
+}
+
+.main-content-inner {
+    padding-left: 30px;
+}
